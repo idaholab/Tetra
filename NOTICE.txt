@@ -41,3 +41,4 @@ Lise Cecile Madeleine Charlot
 Nicholas J Mecham
 
 
+This software borrows software from laumiulun, the code is housed at: https://github.com/laumiulun/tetra. An Official copy of the license for that software is located at: https://github.com/laumiulun/tetra?tab=LGPL-2.1-1-ov-file
